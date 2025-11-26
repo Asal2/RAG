@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+langchain
+langchain-community
+langchain-openai
+pinecone-client
+PyMuPDF
+python-dotenv
+pyngrok
+langchain_pinecone

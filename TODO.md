@@ -1,0 +1,1 @@
+- [x] Fix undefined 'api_key=openai_api_key' in get_llm function by changing to 'api_key=os.getenv("OPENAI_API_KEY")' in backend/app/logic.py
